@@ -1,0 +1,70 @@
+:root {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --color_CuerpoBase: #227179;;
+  --color_MarcoBase: #1d5d64;
+  --color_Enfasi_01: #fffc00;
+  --color_Enfasi_02: #333333;
+  --color_LetraPrincipal: #ffffff;  
+}
+
+body {  
+  margin: 0px;
+  padding: 2rem 0.5rem 2rem 0.5rem;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-y: auto;
+  background-color: var(--color_CuerpoBase);
+  font-size: 12px;
+}
+
+Button {
+  font-size: 16px;
+  padding: 8px;
+}
+
+.p-dialog .p-dialog-header .p-dialog-title {
+  font-size: 18px;
+}
+.p-dialog .p-dialog-header {
+  padding: 0.3rem;
+  background: #545454;
+}
+
+.p-dialog .p-dialog-content {
+  background: var(--color_MarcoBase);
+  color: #ffffff;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+.p-dialog .p-dialog-footer{
+  padding: 0.3rem;
+  background: #545454;
+}
+
+.p-button.p-button-icon-only.p-button-rounded {
+  border-radius: 50%;
+  height: 2rem;
+  width: 2rem;  
+}
+
+.p-card .p-card-body{
+    font-size: 14px;   
+    margin: 5px 0px 5px 0px;
+    background: #42607a;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 5px !important;
+}
+
+.p-inputtext {
+    font-size: 16px;
+    padding: 5px;
+}

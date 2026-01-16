@@ -1,0 +1,27 @@
+services:
+  # --- SERVICIO BACKEND ---
+  api:
+    container_name: challenge-backend
+    build: 
+      context: ./back-todoapp
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./datos_db:/app/data
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Data Source=/app/data/app.db
+    restart: always
+
+  # --- SERVICIO FRONTEND ---
+  web:
+    container_name: challenge-frontend
+    build:
+      context: ./front-todoapp
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - api
+    restart: always

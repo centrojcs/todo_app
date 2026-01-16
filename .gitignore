@@ -1,0 +1,23 @@
+# --- Dependencias y Build ---
+node_modules/
+dist/
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+
+# --- Base de Datos Local ---
+# Ignoramos los archivos de BD para no subir tus datos de prueba
+*.db
+*.db-shm
+*.db-wal
+# Opcional: Si quieres ignorar toda la carpeta de datos
+datos_db/
+
+# --- Sistema Operativo ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log

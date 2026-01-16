@@ -1,0 +1,101 @@
+
+.divContenedor {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.divPrincipal {
+    position: fixed;
+    
+    /* Anclajes (El "techo" y el "piso") */
+    top: calc(70px + env(safe-area-inset-top));
+    bottom: calc(70px + env(safe-area-inset-bottom));
+
+    height: auto; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 30px);
+    max-width: 650px;
+    
+    /* Estética */
+    border: 1px solid #c4c4c4;
+    background: var(--color_MarcoBase);
+    border-radius: 10px;
+    padding: 10px;
+    
+    /* Sombras */
+    box-shadow: 3px 3px 7px 0px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 3px 3px 7px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 3px 3px 7px 0px rgba(0,0,0,0.75);
+
+    overflow-y: auto; 
+}
+
+.divPrincipal .divCaption {
+    height: 50px;
+    border-bottom: 1px solid var(--color_Enfasi_01);
+    padding: 3px 3px 10px 3px;
+    text-align: right;
+    font-size: 14px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.divPrincipal .divContenido{
+
+    position: fixed;
+    
+    /* Anclajes (El "techo" y el "piso") */
+    top: calc(70px + env(safe-area-inset-top));
+    bottom: calc(15px + env(safe-area-inset-bottom));
+
+    left: 50%;
+    transform: translateX(-50%);    
+    width: calc(100% - 10px);
+
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #c4c4c4;
+    overflow-y: auto;
+    background: #4a4a4a;
+
+}
+
+/*
+
+.divPrincipal{
+    border: 1px solid #c4c4c4;
+    background: var(--color_MarcoBase);
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+    height: 30rem;
+    max-width: 650px;
+    margin-top: 25px;
+    margin-bottom: 25px;    
+    box-shadow: 3px 3px 7px 0px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 3px 3px 7px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 3px 3px 7px 0px rgba(0,0,0,0.75);    
+}
+
+
+.divPrincipal .divContenido{
+    width: 100%;
+    height: 26.6rem;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid #c4c4c4;
+    overflow-y: auto;
+    background: #4a4a4a;
+
+}
+
+
+
+*/

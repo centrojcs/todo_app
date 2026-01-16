@@ -1,0 +1,13 @@
+
+.p-card .p-card-body{
+    font-size: 14px;   
+    margin: 5px 0px 5px 0px;
+    background: #42607a;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.p-card .p-card-content {
+    padding: 5px !important;
+}
