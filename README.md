@@ -1,7 +1,7 @@
 
 🚀 Challenge Full Stack: TodoApp
 
-Este proyecto es una solución integral para un sistema de gestión de tareas, desarrollado con una arquitectura desacoplada y moderna, totalmente contenedorizada para facilitar su despliegue y revisión.
+Hola mi nombre es Julio Sosa, este proyecto es una solución integral para un sistema de gestión de tareas, desarrollado con una arquitectura desacoplada y moderna, totalmente contenedorizada para facilitar su despliegue y revisión.
 
 🛠️ Tecnologías Utilizadas
 Backend: ASP.NET Core 8 (Web API) siguiendo principios de Clean Architecture.
